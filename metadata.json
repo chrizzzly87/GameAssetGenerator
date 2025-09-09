@@ -1,0 +1,5 @@
+{
+  "name": "Game Character Pose Generator",
+  "description": "Upload images of your game character, describe a new pose or expression, and generate new character art with a custom background.",
+  "requestFramePermissions": []
+}
